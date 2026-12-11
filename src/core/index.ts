@@ -526,6 +526,9 @@ export async function transformMacros(
     if (ty === 'bigint') {
       return `${value}n`
     }
+    if (ty === 'number') {
+      return Object.is(value, -0) ? '-0' : String(value)
+    }
     if (ty === 'function') {
       needWrap = true
       return `$macros$wrap(${(value as Function).toString()})`

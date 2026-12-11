@@ -145,6 +145,23 @@ exports[`fixture > fixtures/node-builtin.js 1`] = `
 "
 `;
 
+exports[`fixture > fixtures/non-finite.js 1`] = `
+"// non-finite.js
+console.log(Infinity, NaN, Object.is(-0, -0));
+console.log([
+	Infinity,
+	-Infinity,
+	NaN,
+	-0
+]);
+console.log({
+	"max": Infinity,
+	"ratio": NaN,
+	"offset": -0
+});
+"
+`;
+
 exports[`fixture > fixtures/non-macros.js 1`] = `
 "// non-macros.js
 {
